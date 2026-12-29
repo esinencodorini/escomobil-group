@@ -4,7 +4,7 @@
 
 Resursele de lucru susțin confirmarea etapelor și deciziilor de management. Lista de mai jos indică tipurile de materiale disponibile; originalele comerciale, rapoartele și propunerile vizuale neaprobate se consultă prin acces privat autorizat. Nu sunt atașamente publice aprobate.
 
-În checkout-ul local autorizat, biblioteca de evaluare este separată în `resurse-private/README.md` și are legături către originalele aferente fiecărui capitol. Aceasta nu este urmărită de Git și nu există pe GitHub. Pentru a evita legăturile nefuncționale, paginile publicabile indică acest index, nu fișierele private.
+În checkout-ul local autorizat, biblioteca de evaluare este separată în `resurse-private/README.md` și are legături către originalele aferente fiecărui capitol. Originalele neaprobate din bibliotecă nu sunt urmărite de Git și nu există pe GitHub. Folderul poate conține fișiere aprobate individual pentru publicare; un link devine disponibil pe GitHub numai după includerea autorizată a documentului în repository. Consultați [regulile de colaborare](COLABORARE.md) înainte de adăugarea resurselor.
 
 ## CAP-01
 
