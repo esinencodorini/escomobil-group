@@ -45,6 +45,7 @@ Procentele sunt **estimări de maturitate pentru scopul revizuit**, nu procente 
 
 - [Roadmap — etape și dependențe](ROADMAP.md): succesiunea dezvoltării, pregătirea lansării și extinderile.
 - [Reguli de colaborare și confidențialitate](COLABORARE.md): cum confirmăm deciziile, actualizăm progresul și protejăm informațiile.
+- [Resurse pentru evaluarea proiectului](RESURSE.md): rapoarte, cercetări și referințe vizuale, organizate pe capitole; originalele se consultă privat.
 - Selectați capitolul CAP din matrice pentru a vedea lucrările realizate, livrabilele rămase, întrebările bifabile, criteriul de finalizare și capitolele conexe.
 
 ## Următorul pas

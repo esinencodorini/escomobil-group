@@ -39,6 +39,10 @@ Bifați după confirmarea unei decizii; consemnați răspunsul public doar dacă
 
 Identitatea este aprobată, ambele experiențe sunt ușor de utilizat și conduc la cereri de ofertă reale, fără confuzie între limbă, piață și tipul clientului.
 
+## Resurse pentru evaluare
+
+Consultați [indexul resurselor — CAP-01](RESURSE.md#cap-01). Originalele se accesează în biblioteca locală autorizată, în pagina `resurse-private/CAP-01.md`. Nu sunt atașamente publice aprobate.
+
 ## Capitole conexe
 
 [CAP-02](CAP-02.md) · [CAP-05](CAP-05.md) · [CAP-07](CAP-07.md) · [CAP-12](CAP-12.md)

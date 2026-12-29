@@ -40,6 +40,10 @@ Bifați după confirmarea unei decizii; consemnați răspunsul public doar dacă
 
 Evenimentele aprobate sunt măsurate și deduplicate, iar rezultatele comerciale pot fi reconciliate cu sursa lor. Nu sunt comunicate rate de conversie nemăsurate.
 
+## Resurse pentru evaluare
+
+Consultați [indexul resurselor — CAP-09](RESURSE.md#cap-09). Originalele se accesează în biblioteca locală autorizată, în pagina `resurse-private/CAP-09.md`. Nu sunt atașamente publice aprobate.
+
 ## Capitole conexe
 
 [CAP-05](CAP-05.md) · [CAP-08](CAP-08.md) · [CAP-10](CAP-10.md) · [CAP-12](CAP-12.md) · [CAP-13](CAP-13.md)

@@ -39,6 +39,10 @@ Bifați după confirmarea unei decizii; consemnați răspunsul public doar dacă
 
 Fiecare proiect și afirmație de încredere are o sursă autorizată; nicio recenzie fictivă sau certificare neconfirmată nu este prezentată drept reală.
 
+## Resurse pentru evaluare
+
+Consultați [indexul resurselor — CAP-07](RESURSE.md#cap-07). Originalele se accesează în biblioteca locală autorizată, în pagina `resurse-private/CAP-07.md`. Nu sunt atașamente publice aprobate.
+
 ## Capitole conexe
 
 [CAP-01](CAP-01.md) · [CAP-02](CAP-02.md) · [CAP-05](CAP-05.md) · [CAP-08](CAP-08.md)

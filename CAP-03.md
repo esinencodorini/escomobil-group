@@ -40,6 +40,10 @@ Bifați după confirmarea unei decizii; consemnați răspunsul public doar dacă
 
 Clientul poate descrie rapid necesarul; orice estimare este marcată ca orientativă, iar prețul final și dimensiunile de fabricație sunt confirmate de specialiști. Nu se generează automat specificații de producție.
 
+## Resurse pentru evaluare
+
+Consultați [indexul resurselor — CAP-03](RESURSE.md#cap-03). Originalele se accesează în biblioteca locală autorizată, în pagina `resurse-private/CAP-03.md`. Nu sunt atașamente publice aprobate.
+
 ## Capitole conexe
 
 [CAP-02](CAP-02.md) · [CAP-04](CAP-04.md) · [CAP-05](CAP-05.md) · [CAP-13](CAP-13.md)

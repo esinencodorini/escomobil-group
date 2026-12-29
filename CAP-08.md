@@ -39,6 +39,10 @@ Bifați după confirmarea unei decizii; consemnați răspunsul public doar dacă
 
 Paginile aprobate sunt indexabile, verificabile și relevante; website-ul nu promite servicii în zone neconfirmate și nu prezintă locații fictive.
 
+## Resurse pentru evaluare
+
+Consultați [indexul resurselor — CAP-08](RESURSE.md#cap-08). Originalele se accesează în biblioteca locală autorizată, în pagina `resurse-private/CAP-08.md`. Nu sunt atașamente publice aprobate.
+
 ## Capitole conexe
 
 [CAP-01](CAP-01.md) · [CAP-02](CAP-02.md) · [CAP-07](CAP-07.md) · [CAP-09](CAP-09.md) · [CAP-13](CAP-13.md)

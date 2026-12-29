@@ -41,6 +41,10 @@ Bifați după confirmarea unei decizii; consemnați răspunsul public doar dacă
 
 O cerere acceptată se păstrează chiar dacă emailul eșuează. Notificările corecte ajung la destinatarii autorizați, iar erorile sunt vizibile responsabilului; reîncercările nu generează solicitări sau mesaje necontrolate.
 
+## Resurse pentru evaluare
+
+Consultați [indexul resurselor — CAP-05](RESURSE.md#cap-05). Originalele se accesează în biblioteca locală autorizată, în pagina `resurse-private/CAP-05.md`. Nu sunt atașamente publice aprobate.
+
 ## Capitole conexe
 
 [CAP-04](CAP-04.md) · [CAP-06](CAP-06.md) · [CAP-10](CAP-10.md) · [CAP-11](CAP-11.md) · [CAP-12](CAP-12.md)

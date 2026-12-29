@@ -27,6 +27,10 @@ Este un **repository public**, nu un spațiu privat. Accesul la repository nu î
 - Pregătiți actualizările într-un checkout independent dedicat acestui repository. Nu transferați istoricul sau fișierele repository-ului intern și nu sincronizați automat conținutul privat.
 - Înainte de publicare, verificați integral modificările și autorizația pentru conținutul exact. Dacă apare o posibilă divulgare, opriți publicarea și anunțați proprietarul printr-un canal privat.
 
+## Resurse de evaluare
+
+[Indexul resurselor](RESURSE.md) este publicabil după revizuire. Originalele cerute pentru evaluare locală se păstrează separat, în biblioteca `resurse-private/`, exclusă din Git. Nu le adăugați forțat în istoric, nu le încărcați în issue-uri și nu le serviți printr-un link public. Publicarea unei versiuni curate necesită verificarea și aprobarea conținutului exact.
+
 ## Formatul unei actualizări
 
 - Data și capitolul CAP.

@@ -40,6 +40,10 @@ Bifați după confirmarea unei decizii; consemnați răspunsul public doar dacă
 
 Partenerii autorizați pot utiliza funcțiile profesionale aprobate; termenii comerciali rămân controlați, iar succesul este evaluat pe rezultate reale.
 
+## Resurse pentru evaluare
+
+Consultați [indexul resurselor — CAP-13](RESURSE.md#cap-13). Originalele se accesează în biblioteca locală autorizată, în pagina `resurse-private/CAP-13.md`. Nu sunt atașamente publice aprobate.
+
 ## Capitole conexe
 
 [CAP-02](CAP-02.md) · [CAP-03](CAP-03.md) · [CAP-04](CAP-04.md) · [CAP-05](CAP-05.md) · [CAP-08](CAP-08.md) · [CAP-09](CAP-09.md) · [CAP-10](CAP-10.md)
