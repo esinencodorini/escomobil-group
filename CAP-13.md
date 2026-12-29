@@ -44,11 +44,11 @@ Partenerii autorizați pot utiliza funcțiile profesionale aprobate; termenii co
 
 Consultați [indexul resurselor — CAP-13](RESURSE.md#cap-13). Originalele se accesează în biblioteca locală autorizată, în pagina `resurse-private/CAP-13.md`. Nu sunt atașamente publice aprobate.
 
-<!-- LOCAL-REVIEW-BEGIN: LOCAL BRANCH ONLY / NU PUBLICAȚI -->
+<!-- LOCAL-REVIEW-BEGIN: LOCAL MAIN ONLY / NU PUBLICAȚI -->
 
 ### Documente originale — cercetare B2B pentru export (29.12.2026)
 
-**Vizualizare strict locală pentru management. Această secțiune poate exista numai în branch-ul local de evaluare; nu o publicați și nu o integrați în main.**
+**Vizualizare strict locală pentru management. Această secțiune este inclusă în main local la cererea proprietarului. Nu publicați acest istoric pe GitHub; pregătiți separat o versiune publicabilă, aprobată, fără referințe la resursele private.**
 
 - [📄 Raport PDF — cercetarea extinsă, 140 de companii](resurse-private/research-b2b/ESCOMOBIL_B2B_2027_140_Companii_Raport.pdf)
 - [📊 Excel — baza de cercetare cu 140 de companii](resurse-private/research-b2b/ESCOMOBIL_B2B_2027_140_Companii.xlsx)
