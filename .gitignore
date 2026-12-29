@@ -1,2 +1,2 @@
-# Nu excludem global folderul resurse-private.
-# Verificați și aprobați fiecare fișier înainte de a-l adăuga în Git.
+# Resursele se adaugă explicit, după verificarea conținutului.
+# Folderul resurse/ nu este ignorat.

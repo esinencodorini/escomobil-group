@@ -42,7 +42,7 @@ Clientul poate descrie rapid necesarul; orice estimare este marcată ca orientat
 
 ## Resurse pentru evaluare
 
-Consultați [indexul resurselor — CAP-03](RESURSE.md#cap-03). Originalele se accesează în biblioteca locală autorizată, în pagina `resurse-private/CAP-03.md`. Nu sunt atașamente publice aprobate.
+Consultați [indexul resurselor — CAP-03](RESURSE.md#cap-03). Consultați [documentele și materialele capitolului](resurse/CAP-03.md). Aprobarea pentru publicare rămâne distinctă de includerea în Git local.
 
 ## Capitole conexe
 

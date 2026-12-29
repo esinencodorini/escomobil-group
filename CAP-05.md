@@ -43,7 +43,7 @@ O cerere acceptată se păstrează chiar dacă emailul eșuează. Notificările 
 
 ## Resurse pentru evaluare
 
-Consultați [indexul resurselor — CAP-05](RESURSE.md#cap-05). Originalele se accesează în biblioteca locală autorizată, în pagina `resurse-private/CAP-05.md`. Nu sunt atașamente publice aprobate.
+Consultați [indexul resurselor — CAP-05](RESURSE.md#cap-05). Consultați [documentele și materialele capitolului](resurse/CAP-05.md). Aprobarea pentru publicare rămâne distinctă de includerea în Git local.
 
 ## Capitole conexe
 

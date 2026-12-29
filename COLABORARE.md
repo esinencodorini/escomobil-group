@@ -29,7 +29,7 @@ Este un **repository public**, nu un spațiu privat. Accesul la repository nu î
 
 ## Resurse de evaluare
 
-[Indexul resurselor](RESURSE.md) este publicabil după revizuire. Folderul `resurse-private/` nu mai este exclus global din Git; eligibilitatea pentru publicare se decide individual. Originalele neaprobate rămân strict locale și nu se adaugă în istoric, issue-uri sau atașamente publice. Verificați conținutul exact și metadatele fiecărui fișier înainte de aprobare. Adăugați numai fișierele aprobate, pe căi explicite, nu întregul folder. Protecțiile locale pentru fișierele neaprobate se păstrează până la aprobarea individuală.
+[Indexul resurselor](RESURSE.md) și [biblioteca de documente](resurse/README.md) reunesc materialele de evaluare. Folderul `resurse/` nu este ignorat. Proprietarul a autorizat includerea locală în Git a bibliotecii existente; aceasta nu este o autorizare automată de publicare pe GitHub. Nu publicați conținut sensibil. Verificați individual fișierele, metadatele și istoricul care ar fi transmis; opriți publicarea dacă există informații confidențiale sau neaprobate. Materialele viitoare se adaugă explicit, după verificare. Nu publicați automat întregul branch.
 
 ## Formatul unei actualizări
 

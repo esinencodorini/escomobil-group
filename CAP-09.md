@@ -42,7 +42,7 @@ Evenimentele aprobate sunt măsurate și deduplicate, iar rezultatele comerciale
 
 ## Resurse pentru evaluare
 
-Consultați [indexul resurselor — CAP-09](RESURSE.md#cap-09). Originalele se accesează în biblioteca locală autorizată, în pagina `resurse-private/CAP-09.md`. Nu sunt atașamente publice aprobate.
+Consultați [indexul resurselor — CAP-09](RESURSE.md#cap-09). Consultați [documentele și materialele capitolului](resurse/CAP-09.md). Aprobarea pentru publicare rămâne distinctă de includerea în Git local.
 
 ## Capitole conexe
 

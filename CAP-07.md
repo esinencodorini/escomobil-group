@@ -41,7 +41,7 @@ Fiecare proiect și afirmație de încredere are o sursă autorizată; nicio rec
 
 ## Resurse pentru evaluare
 
-Consultați [indexul resurselor — CAP-07](RESURSE.md#cap-07). Originalele se accesează în biblioteca locală autorizată, în pagina `resurse-private/CAP-07.md`. Nu sunt atașamente publice aprobate.
+Consultați [indexul resurselor — CAP-07](RESURSE.md#cap-07). Consultați [documentele și materialele capitolului](resurse/CAP-07.md). Aprobarea pentru publicare rămâne distinctă de includerea în Git local.
 
 ## Capitole conexe
 

@@ -1,0 +1,828 @@
+{
+  "classification": "Owner-authorized local Git inclusion; public release review required",
+  "date": "2026-12-29",
+  "resources": [
+    {
+      "path": "research-b2b/ESCOMOBIL_B2B_2027_140_Companii_Raport.pdf",
+      "title": "Cercetare B2B extinsă — 140 de companii, raport PDF",
+      "chapters": [
+        "08",
+        "09",
+        "13"
+      ],
+      "kind": "pdf",
+      "note": "Ediția extinsă, referința curentă; include informații comerciale și ipoteze.",
+      "bytes": 3973169,
+      "sha256": "3f19b87893e5a6bc4a0e8994282b542a4ff321ac9a3531011b47279b42bc3402"
+    },
+    {
+      "path": "research-b2b/ESCOMOBIL_B2B_2027_140_Companii.xlsx",
+      "title": "Cercetare B2B extinsă — 140 de companii, Excel",
+      "chapters": [
+        "08",
+        "09",
+        "13"
+      ],
+      "kind": "xlsx",
+      "note": "Ediția extinsă, cu foi de prospectare, contacte, ipoteze și model.",
+      "bytes": 2198347,
+      "sha256": "a78a29dbbd57c9224c83ed0bfda415d9b58bd34286c706f91cef6f7a5be9d722"
+    },
+    {
+      "path": "research-b2b/ESCOMOBIL_B2B_2027_140_Harti_si_Grafice.zip",
+      "title": "Hărți și grafice — ediția extinsă",
+      "chapters": [
+        "08",
+        "09",
+        "13"
+      ],
+      "kind": "zip",
+      "note": "Arhivă vizuală a ediției extinse.",
+      "bytes": 3712641,
+      "sha256": "2f11ae534723b3a21f866359169d269f5b68b61513e89457988964bf6b4c0c77"
+    },
+    {
+      "path": "research-b2b/ESCOMOBIL_B2B_2027_70_companii_35_zone.xlsx",
+      "title": "Cercetare inițială — 70 de companii",
+      "chapters": [
+        "08",
+        "09",
+        "13"
+      ],
+      "kind": "xlsx",
+      "note": "Ediție istorică, nu substituie lista extinsă.",
+      "bytes": 27519,
+      "sha256": "c70f91f2e2d5d8848a4b36bb2b05b93f8e3264db1e410e5e82c871867f727592"
+    },
+    {
+      "path": "research-b2b/ESCOMOBIL_B2B_2027_Atlas_si_Strategie.xlsx",
+      "title": "Atlas și strategie B2B",
+      "chapters": [
+        "08",
+        "09",
+        "13"
+      ],
+      "kind": "xlsx",
+      "note": "Material istoric de planificare.",
+      "bytes": 1883786,
+      "sha256": "75eb12a7d5dfa7063baff437ccf0906c7cb79dbccb7a2fc8e6a2a75519e29e2f"
+    },
+    {
+      "path": "research-b2b/ESCOMOBIL_B2B_2027_Harta_Europei.png",
+      "title": "Harta Europei",
+      "chapters": [
+        "08",
+        "09",
+        "13"
+      ],
+      "kind": "png",
+      "note": "Material vizual din cercetarea anterioară.",
+      "bytes": 358010,
+      "sha256": "c29bd8b5536b4c7f75aa96844c91d179172ac911974a5409a770dc5d74d24a5b"
+    },
+    {
+      "path": "research-b2b/ESCOMOBIL_B2B_2027_Raport_vizual.pdf",
+      "title": "Raport vizual B2B anterior",
+      "chapters": [
+        "08",
+        "09",
+        "13"
+      ],
+      "kind": "pdf",
+      "note": "Ediție istorică, nu substituie raportul extins.",
+      "bytes": 1203466,
+      "sha256": "6ad30ae5b3c620fad2b417b48a2420d0241b22626e3d87e04a1b274c3d64b45f"
+    },
+    {
+      "path": "ux-si-marketing/ESCOMOBIL_Trafic_Cereri_Contracte_Moldova.pdf",
+      "title": "Moldova — trafic, cereri și contracte",
+      "chapters": [
+        "05",
+        "08",
+        "09"
+      ],
+      "kind": "pdf",
+      "note": "Cercetare și model de planificare, nu rezultate comerciale măsurate.",
+      "bytes": 624250,
+      "sha256": "38a27240f941e7fca500f8d59b6498f127a99740e16af1f04de3dda6c30c2111"
+    },
+    {
+      "path": "ux-si-marketing/Escomobil_Buyer_and_Homepage_Visuals.pdf",
+      "title": "Profiluri de cumpărători și direcția homepage",
+      "chapters": [
+        "01",
+        "05",
+        "09"
+      ],
+      "kind": "pdf",
+      "note": "Cercetare și referințe vizuale pentru evaluare.",
+      "bytes": 58132,
+      "sha256": "21e93a0c165b78dfaf93278fb81c9addbe27df4081a1af825f47266780b973c4"
+    },
+    {
+      "path": "ux-si-marketing/Escomobil_Conversion_Wireframes.pdf",
+      "title": "Wireframe-uri și trasee de conversie",
+      "chapters": [
+        "01",
+        "03",
+        "05",
+        "07"
+      ],
+      "kind": "pdf",
+      "note": "Referință istorică de UX; ordinea și cerințele actuale sunt în capitolele CAP.",
+      "bytes": 605198,
+      "sha256": "06b03dfd71839aad2eb8fe29e573a01918a003276a4dd9d182820a1f937baf34"
+    },
+    {
+      "path": "raport-progres/ESCOMOBIL_Raport_Progres_2026-12-29.pdf",
+      "title": "Raportul de progres pentru proprietar — 29.12.2026",
+      "chapters": [],
+      "kind": "pdf",
+      "note": "Evaluare datată, în scopul anterior; procentele curente ale planului revizuit sunt în README și CAP.",
+      "bytes": 101446,
+      "sha256": "0903d4fb38b2335a638125498a0363f4cc0f1a8419bd2d1dacc8ca21d8bfa452"
+    },
+    {
+      "path": "brand/originals/reference-boards/B01-initial-three-directions.png",
+      "title": "B01-initial-three-directions",
+      "chapters": [
+        "01"
+      ],
+      "kind": "png",
+      "note": "Planșe originale",
+      "bytes": 1384264,
+      "sha256": "ddcf75f03408e914dc840fb0dc93f329c50202e176519fbfccb95775089b313a"
+    },
+    {
+      "path": "brand/originals/reference-boards/B02-refinement-favorites-v01-v03.png",
+      "title": "B02-refinement-favorites-v01-v03",
+      "chapters": [
+        "01"
+      ],
+      "kind": "png",
+      "note": "Planșe originale",
+      "bytes": 1459405,
+      "sha256": "09e8485c457c028b1387fef39afccd255a1681844f983b311b9128b2b2daff95"
+    },
+    {
+      "path": "brand/originals/reference-boards/B03-extra-alternatives-v01-v03-v04-v05-v06.png",
+      "title": "B03-extra-alternatives-v01-v03-v04-v05-v06",
+      "chapters": [
+        "01"
+      ],
+      "kind": "png",
+      "note": "Planșe originale",
+      "bytes": 1448390,
+      "sha256": "4ab96f36815486b9a264dd42ea431abfbd0120a733f209848260984d281ce1e4"
+    },
+    {
+      "path": "brand/originals/reference-boards/B04-final-exploration-and-layout.png",
+      "title": "B04-final-exploration-and-layout",
+      "chapters": [
+        "01"
+      ],
+      "kind": "png",
+      "note": "Planșe originale",
+      "bytes": 1353669,
+      "sha256": "1ed18fec5e492d8ef31acf94a8e5408b304cb6c78cb0192d8d2f735535f108aa"
+    },
+    {
+      "path": "brand/originals/reference-lockups/B01-V01.png",
+      "title": "B01-V01",
+      "chapters": [
+        "01"
+      ],
+      "kind": "png",
+      "note": "Decupaje originale",
+      "bytes": 78195,
+      "sha256": "7541f6fe05bf707debf13f73f657ed1329f68a4c42a262e160aacef25ce18773"
+    },
+    {
+      "path": "brand/originals/reference-lockups/B01-V02.png",
+      "title": "B01-V02",
+      "chapters": [
+        "01"
+      ],
+      "kind": "png",
+      "note": "Decupaje originale",
+      "bytes": 96419,
+      "sha256": "5895877f706be8ebfce62e74d305f1f534dd28d77c17f02598aa55675da7fb65"
+    },
+    {
+      "path": "brand/originals/reference-lockups/B01-V03.png",
+      "title": "B01-V03",
+      "chapters": [
+        "01"
+      ],
+      "kind": "png",
+      "note": "Decupaje originale",
+      "bytes": 88829,
+      "sha256": "9a01c656ce7eafdb2953abd6b233b21237a4ead840e7fffddb92d1e183afda36"
+    },
+    {
+      "path": "brand/originals/reference-lockups/B02-V01-dark.png",
+      "title": "B02-V01-dark",
+      "chapters": [
+        "01"
+      ],
+      "kind": "png",
+      "note": "Decupaje originale",
+      "bytes": 75556,
+      "sha256": "79411bcfe7686a14956e34858c447e8057c3c337e953fff0225cdb0f795e45a4"
+    },
+    {
+      "path": "brand/originals/reference-lockups/B02-V01.png",
+      "title": "B02-V01",
+      "chapters": [
+        "01"
+      ],
+      "kind": "png",
+      "note": "Decupaje originale",
+      "bytes": 111406,
+      "sha256": "dd73ffa02ceee06017b9409008f8812ada8f38b785868e40eb82ce19efe495e9"
+    },
+    {
+      "path": "brand/originals/reference-lockups/B02-V03-dark.png",
+      "title": "B02-V03-dark",
+      "chapters": [
+        "01"
+      ],
+      "kind": "png",
+      "note": "Decupaje originale",
+      "bytes": 68952,
+      "sha256": "8905b8df09ccddf54ae03f03e459821dd7fd355c75a674b37427252967e6aa8f"
+    },
+    {
+      "path": "brand/originals/reference-lockups/B02-V03.png",
+      "title": "B02-V03",
+      "chapters": [
+        "01"
+      ],
+      "kind": "png",
+      "note": "Decupaje originale",
+      "bytes": 98486,
+      "sha256": "7666c56a5166b9b31301d685c0b69039b423ea33491fba29fd0fcd4a29796a97"
+    },
+    {
+      "path": "brand/originals/reference-lockups/B03-V01.png",
+      "title": "B03-V01",
+      "chapters": [
+        "01"
+      ],
+      "kind": "png",
+      "note": "Decupaje originale",
+      "bytes": 81852,
+      "sha256": "8f9920f7ea068e1c50b1e83dd19963e5e2e8228cbef17674abaea1479e56c430"
+    },
+    {
+      "path": "brand/originals/reference-lockups/B03-V03.png",
+      "title": "B03-V03",
+      "chapters": [
+        "01"
+      ],
+      "kind": "png",
+      "note": "Decupaje originale",
+      "bytes": 86472,
+      "sha256": "369374a8b9648dcdab3bc10474436871e5edfe126f2c722a1c1ca02d5f39a663"
+    },
+    {
+      "path": "brand/originals/reference-lockups/B03-V04.png",
+      "title": "B03-V04",
+      "chapters": [
+        "01"
+      ],
+      "kind": "png",
+      "note": "Decupaje originale",
+      "bytes": 29360,
+      "sha256": "6469cac7d9deec434c292498fa31967f6a0ec8bbd1472ce5c9ec4add6f92728c"
+    },
+    {
+      "path": "brand/originals/reference-lockups/B03-V05.png",
+      "title": "B03-V05",
+      "chapters": [
+        "01"
+      ],
+      "kind": "png",
+      "note": "Decupaje originale",
+      "bytes": 31734,
+      "sha256": "ba95d51a4ca7a35c5abf5952f13ebb493aab0aaeefe1437eb4538894e8d44f92"
+    },
+    {
+      "path": "brand/originals/reference-lockups/B03-V06.png",
+      "title": "B03-V06",
+      "chapters": [
+        "01"
+      ],
+      "kind": "png",
+      "note": "Decupaje originale",
+      "bytes": 30425,
+      "sha256": "e185247fa934b527fca3aea68eadea2629f668a781767dec7e4ca351e3b2f621"
+    },
+    {
+      "path": "brand/originals/reference-lockups/B04-ALT01.png",
+      "title": "B04-ALT01",
+      "chapters": [
+        "01"
+      ],
+      "kind": "png",
+      "note": "Decupaje originale",
+      "bytes": 30161,
+      "sha256": "4e1ee99e1608bf8ee8ef053597bc8006e3a6c54548859f28d71df7481941a2f3"
+    },
+    {
+      "path": "brand/originals/reference-lockups/B04-ALT02.png",
+      "title": "B04-ALT02",
+      "chapters": [
+        "01"
+      ],
+      "kind": "png",
+      "note": "Decupaje originale",
+      "bytes": 28166,
+      "sha256": "fe094fd3bf36aed3c774541f6cd1cda9937a062998a24a8640d631cdbae40878"
+    },
+    {
+      "path": "brand/originals/reference-lockups/B04-ALT03.png",
+      "title": "B04-ALT03",
+      "chapters": [
+        "01"
+      ],
+      "kind": "png",
+      "note": "Decupaje originale",
+      "bytes": 26896,
+      "sha256": "8095f301826590bb27b1c89ca41659a2d708f76a04cb7985ab6481409d6126f9"
+    },
+    {
+      "path": "brand/originals/reference-lockups/B04-ALT04.png",
+      "title": "B04-ALT04",
+      "chapters": [
+        "01"
+      ],
+      "kind": "png",
+      "note": "Decupaje originale",
+      "bytes": 29490,
+      "sha256": "2b1898286268b5cb2b9b9be27ddc83b9b00d9d75592d0ae20f35ece7043f7454"
+    },
+    {
+      "path": "brand/originals/reference-lockups/B04-V01.png",
+      "title": "B04-V01",
+      "chapters": [
+        "01"
+      ],
+      "kind": "png",
+      "note": "Decupaje originale",
+      "bytes": 97665,
+      "sha256": "e90a8ee25e29c0d3f32304ce41915419715e40458a614fe2d008211062b9bba7"
+    },
+    {
+      "path": "brand/originals/reference-lockups/B04-V03.png",
+      "title": "B04-V03",
+      "chapters": [
+        "01"
+      ],
+      "kind": "png",
+      "note": "Decupaje originale",
+      "bytes": 106212,
+      "sha256": "2a03d7ed28d1f96119415bd4409a19e9435863f417087f73a4dcbf123382177c"
+    },
+    {
+      "path": "brand/shortlist-2026-12-02/A1.png",
+      "title": "A1",
+      "chapters": [
+        "01"
+      ],
+      "kind": "png",
+      "note": "Selecția pentru comparație",
+      "bytes": 111107,
+      "sha256": "84ef1635abc07ddc3a364d9b03dcf0269b8318578a83ffd0612286329ff6c11b"
+    },
+    {
+      "path": "brand/shortlist-2026-12-02/D1.png",
+      "title": "D1",
+      "chapters": [
+        "01"
+      ],
+      "kind": "png",
+      "note": "Selecția pentru comparație",
+      "bytes": 105630,
+      "sha256": "710144046642d9219a2842bcfc03414b9ba8afb00094fd669384e9e68dd0e4b8"
+    },
+    {
+      "path": "brand/shortlist-2026-12-02/D3.png",
+      "title": "D3",
+      "chapters": [
+        "01"
+      ],
+      "kind": "png",
+      "note": "Selecția pentru comparație",
+      "bytes": 108944,
+      "sha256": "c7cb767ca08c1937ae4ce219b2ef5b2b2ac532fa3a0b30962ad1cd424e96e3ab"
+    },
+    {
+      "path": "brand/shortlist-2026-12-02/E02.png",
+      "title": "E02",
+      "chapters": [
+        "01"
+      ],
+      "kind": "png",
+      "note": "Selecția pentru comparație",
+      "bytes": 123433,
+      "sha256": "5fbea127b6fc1cd551bf97b8bfaee1f52914eddddb655ba85b2edca0f4933d25"
+    },
+    {
+      "path": "brand/shortlist-2026-12-02/E06.png",
+      "title": "E06",
+      "chapters": [
+        "01"
+      ],
+      "kind": "png",
+      "note": "Selecția pentru comparație",
+      "bytes": 158602,
+      "sha256": "8fff73577d9a16a14ecf75e6a13c1b717b5e2121e7eb50eff412231fa9aa5335"
+    },
+    {
+      "path": "brand/shortlist-2026-12-02/E09.png",
+      "title": "E09",
+      "chapters": [
+        "01"
+      ],
+      "kind": "png",
+      "note": "Selecția pentru comparație",
+      "bytes": 127017,
+      "sha256": "d5275a76462405ebb1729742b92d33bcf1ffd4f85156c0c9a145e8f52d5535a1"
+    },
+    {
+      "path": "brand/shortlist-2026-12-02/F2.png",
+      "title": "F2",
+      "chapters": [
+        "01"
+      ],
+      "kind": "png",
+      "note": "Selecția pentru comparație",
+      "bytes": 248147,
+      "sha256": "55e9a2b1ff2b121f7c3e6764ff9a06d16f8d1253b22a0e15a4a2df4525ec552b"
+    },
+    {
+      "path": "brand/shortlist-2026-12-02/F6.png",
+      "title": "F6",
+      "chapters": [
+        "01"
+      ],
+      "kind": "png",
+      "note": "Selecția pentru comparație",
+      "bytes": 137166,
+      "sha256": "490165e7c4f0be4585b253175af955e884ff7a6acd2d45ee77921c1fd5b59e2a"
+    },
+    {
+      "path": "brand/candidates/v01-original-dark.svg",
+      "title": "v01-original-dark",
+      "chapters": [
+        "01"
+      ],
+      "kind": "svg",
+      "note": "Redesenări SVG independente (deschis/închis)",
+      "bytes": 471,
+      "sha256": "87e672f4a60f44a822022ae398346c345b63a864baeb9f2702f0086b368d5614"
+    },
+    {
+      "path": "brand/candidates/v01-original.svg",
+      "title": "v01-original",
+      "chapters": [
+        "01"
+      ],
+      "kind": "svg",
+      "note": "Redesenări SVG independente (deschis/închis)",
+      "bytes": 471,
+      "sha256": "d0bc590548b4c7694f405fc0143448528d55ece6e695c30f85c84d09a5677d09"
+    },
+    {
+      "path": "brand/candidates/v01-r1-window-dark.svg",
+      "title": "v01-r1-window-dark",
+      "chapters": [
+        "01"
+      ],
+      "kind": "svg",
+      "note": "Redesenări SVG independente (deschis/închis)",
+      "bytes": 622,
+      "sha256": "f9139d39e636312963c32c9c6f67d43fb7a145df27fdd1e87ab1ab02e5fb77b2"
+    },
+    {
+      "path": "brand/candidates/v01-r1-window.svg",
+      "title": "v01-r1-window",
+      "chapters": [
+        "01"
+      ],
+      "kind": "svg",
+      "note": "Redesenări SVG independente (deschis/închis)",
+      "bytes": 622,
+      "sha256": "c7abefe02595d422596907b546b9d2a1b01ac74ce9315fd336dd0066df4cc32f"
+    },
+    {
+      "path": "brand/candidates/v01-t1-fluid-dark.svg",
+      "title": "v01-t1-fluid-dark",
+      "chapters": [
+        "01"
+      ],
+      "kind": "svg",
+      "note": "Redesenări SVG independente (deschis/închis)",
+      "bytes": 680,
+      "sha256": "ff90ac132ff7a8c14da39b5d6b3b210300690d3d5c3b9a36d39a428e7d808171"
+    },
+    {
+      "path": "brand/candidates/v01-t1-fluid.svg",
+      "title": "v01-t1-fluid",
+      "chapters": [
+        "01"
+      ],
+      "kind": "svg",
+      "note": "Redesenări SVG independente (deschis/închis)",
+      "bytes": 680,
+      "sha256": "5e6b3dd1e90722b252b6135448c3c9558400341ecabda61e59e8ce13f8cf5bdb"
+    },
+    {
+      "path": "brand/candidates/v01-t2-condensed-dark.svg",
+      "title": "v01-t2-condensed-dark",
+      "chapters": [
+        "01"
+      ],
+      "kind": "svg",
+      "note": "Redesenări SVG independente (deschis/închis)",
+      "bytes": 601,
+      "sha256": "a0ea50f3456db5904d519af90016707077af87b908b0af5a10bc76f815f68984"
+    },
+    {
+      "path": "brand/candidates/v01-t2-condensed.svg",
+      "title": "v01-t2-condensed",
+      "chapters": [
+        "01"
+      ],
+      "kind": "svg",
+      "note": "Redesenări SVG independente (deschis/închis)",
+      "bytes": 601,
+      "sha256": "c51b904eb1dc77a24f39a1bfd6cae1373cd10efd7719343c9a083e5ff671aca5"
+    },
+    {
+      "path": "brand/candidates/v01-t3-integrated-dark.svg",
+      "title": "v01-t3-integrated-dark",
+      "chapters": [
+        "01"
+      ],
+      "kind": "svg",
+      "note": "Redesenări SVG independente (deschis/închis)",
+      "bytes": 683,
+      "sha256": "af3f0be1562c939fed3206cc9d98e8daf0f093eb9498ded7983bc8a5c635c476"
+    },
+    {
+      "path": "brand/candidates/v01-t3-integrated.svg",
+      "title": "v01-t3-integrated",
+      "chapters": [
+        "01"
+      ],
+      "kind": "svg",
+      "note": "Redesenări SVG independente (deschis/închis)",
+      "bytes": 683,
+      "sha256": "b37007b06b80d8835e090194fbf0f8f43801a787e1ffbc0b2ebdb3ed6833e0a7"
+    },
+    {
+      "path": "brand/candidates/v02-original-dark.svg",
+      "title": "v02-original-dark",
+      "chapters": [
+        "01"
+      ],
+      "kind": "svg",
+      "note": "Redesenări SVG independente (deschis/închis)",
+      "bytes": 473,
+      "sha256": "bab259b3b6013e32cb3949b77371dade45c1534f590ba60cf1528c69b462e532"
+    },
+    {
+      "path": "brand/candidates/v02-original.svg",
+      "title": "v02-original",
+      "chapters": [
+        "01"
+      ],
+      "kind": "svg",
+      "note": "Redesenări SVG independente (deschis/închis)",
+      "bytes": 473,
+      "sha256": "6e154bb0c4387eb6630e6f80b21117571b3822ce7f18b74aed5e54ce94d74250"
+    },
+    {
+      "path": "brand/candidates/v03-original-dark.svg",
+      "title": "v03-original-dark",
+      "chapters": [
+        "01"
+      ],
+      "kind": "svg",
+      "note": "Redesenări SVG independente (deschis/închis)",
+      "bytes": 585,
+      "sha256": "77247848105978a850b068cdd3f217427ec47f59639ff7d2d65bdf5aeba2516b"
+    },
+    {
+      "path": "brand/candidates/v03-original.svg",
+      "title": "v03-original",
+      "chapters": [
+        "01"
+      ],
+      "kind": "svg",
+      "note": "Redesenări SVG independente (deschis/închis)",
+      "bytes": 585,
+      "sha256": "b62e69c47bae1825f05ed84ceb2431ee5656165014760e2f8c308141f671c7e6"
+    },
+    {
+      "path": "brand/candidates/v03-r1-window-dark.svg",
+      "title": "v03-r1-window-dark",
+      "chapters": [
+        "01"
+      ],
+      "kind": "svg",
+      "note": "Redesenări SVG independente (deschis/închis)",
+      "bytes": 668,
+      "sha256": "30c244950cf26884ec04eb71572b31ae673b93f35c2a9cf2b48be134403a2918"
+    },
+    {
+      "path": "brand/candidates/v03-r1-window.svg",
+      "title": "v03-r1-window",
+      "chapters": [
+        "01"
+      ],
+      "kind": "svg",
+      "note": "Redesenări SVG independente (deschis/închis)",
+      "bytes": 668,
+      "sha256": "7f432e25cc369bb327d96bd17c3e296595909bb560c37d942a3679fca911b49e"
+    },
+    {
+      "path": "brand/candidates/v03-t1-editorial-dark.svg",
+      "title": "v03-t1-editorial-dark",
+      "chapters": [
+        "01"
+      ],
+      "kind": "svg",
+      "note": "Redesenări SVG independente (deschis/închis)",
+      "bytes": 616,
+      "sha256": "166d3cfb2d28698ade40a9a1dd12f4878398b133b69ba5231e6f4b5046bae730"
+    },
+    {
+      "path": "brand/candidates/v03-t1-editorial.svg",
+      "title": "v03-t1-editorial",
+      "chapters": [
+        "01"
+      ],
+      "kind": "svg",
+      "note": "Redesenări SVG independente (deschis/închis)",
+      "bytes": 616,
+      "sha256": "6511c814f9ef626d5dd841177efef26afc79570fb879ecd304aefaf17a7c3475"
+    },
+    {
+      "path": "brand/candidates/v03-t2-geometric-dark.svg",
+      "title": "v03-t2-geometric-dark",
+      "chapters": [
+        "01"
+      ],
+      "kind": "svg",
+      "note": "Redesenări SVG independente (deschis/închis)",
+      "bytes": 659,
+      "sha256": "3b17553b788ed30d84728e988e2c015511633d1bfcb76076bbbf92c32842a4c2"
+    },
+    {
+      "path": "brand/candidates/v03-t2-geometric.svg",
+      "title": "v03-t2-geometric",
+      "chapters": [
+        "01"
+      ],
+      "kind": "svg",
+      "note": "Redesenări SVG independente (deschis/închis)",
+      "bytes": 659,
+      "sha256": "812a954809833268f1854c493ab09b47d8d36934559bfd42502775b5fdfab632"
+    },
+    {
+      "path": "brand/candidates/v04-modular-dark.svg",
+      "title": "v04-modular-dark",
+      "chapters": [
+        "01"
+      ],
+      "kind": "svg",
+      "note": "Redesenări SVG independente (deschis/închis)",
+      "bytes": 626,
+      "sha256": "41709b059bed25422bb382bd778647e86316ec91658b70f23f667842584334b4"
+    },
+    {
+      "path": "brand/candidates/v04-modular.svg",
+      "title": "v04-modular",
+      "chapters": [
+        "01"
+      ],
+      "kind": "svg",
+      "note": "Redesenări SVG independente (deschis/închis)",
+      "bytes": 626,
+      "sha256": "c9fb6e65bd8a1c393ef5e82390e47119c090c97bd979769578d54091fc1da1a4"
+    },
+    {
+      "path": "brand/candidates/v05-panels-dark.svg",
+      "title": "v05-panels-dark",
+      "chapters": [
+        "01"
+      ],
+      "kind": "svg",
+      "note": "Redesenări SVG independente (deschis/închis)",
+      "bytes": 576,
+      "sha256": "975c05ccebaa04b99487b37d7270a319479edff2b87edffa4a9a36daad5e4097"
+    },
+    {
+      "path": "brand/candidates/v05-panels.svg",
+      "title": "v05-panels",
+      "chapters": [
+        "01"
+      ],
+      "kind": "svg",
+      "note": "Redesenări SVG independente (deschis/închis)",
+      "bytes": 576,
+      "sha256": "13326771f9c50fcd773189b3c9a9cd0380127857415a5c7d131571dbd3dbda91"
+    },
+    {
+      "path": "brand/candidates/v06-monogram-dark.svg",
+      "title": "v06-monogram-dark",
+      "chapters": [
+        "01"
+      ],
+      "kind": "svg",
+      "note": "Redesenări SVG independente (deschis/închis)",
+      "bytes": 568,
+      "sha256": "ce30007cd12b0dae9cf3680c545a9b397efe94e19ee31bd46ca34461e339cd59"
+    },
+    {
+      "path": "brand/candidates/v06-monogram.svg",
+      "title": "v06-monogram",
+      "chapters": [
+        "01"
+      ],
+      "kind": "svg",
+      "note": "Redesenări SVG independente (deschis/închis)",
+      "bytes": 568,
+      "sha256": "469a93e4e25abe0d97a4148611fd311d75098f9bcab3d231dedc25ab81c45b14"
+    },
+    {
+      "path": "brand/demo/b01-v01.png",
+      "title": "b01-v01",
+      "chapters": [
+        "01"
+      ],
+      "kind": "png",
+      "note": "Variantă din interfața demonstrativă; nu master de producție.",
+      "bytes": 78195,
+      "sha256": "7541f6fe05bf707debf13f73f657ed1329f68a4c42a262e160aacef25ce18773"
+    },
+    {
+      "path": "brand/demo/b01-v02.png",
+      "title": "b01-v02",
+      "chapters": [
+        "01"
+      ],
+      "kind": "png",
+      "note": "Variantă din interfața demonstrativă; nu master de producție.",
+      "bytes": 96419,
+      "sha256": "5895877f706be8ebfce62e74d305f1f534dd28d77c17f02598aa55675da7fb65"
+    },
+    {
+      "path": "brand/demo/b04-v03.png",
+      "title": "b04-v03",
+      "chapters": [
+        "01"
+      ],
+      "kind": "png",
+      "note": "Variantă din interfața demonstrativă; nu master de producție.",
+      "bytes": 106874,
+      "sha256": "d87f0b0410db2dc8819886ddd49b5108d1f631aa0aa0925724f16a6b93eac914"
+    },
+    {
+      "path": "brand/demo/perspective-curve.svg",
+      "title": "perspective-curve",
+      "chapters": [
+        "01"
+      ],
+      "kind": "svg",
+      "note": "Variantă din interfața demonstrativă; nu master de producție.",
+      "bytes": 2725,
+      "sha256": "146635044cb12704b2e351d1d1169b73e16a7a5ff3c4faba5123630deada8487"
+    },
+    {
+      "path": "brand/demo/perspective-frame.svg",
+      "title": "perspective-frame",
+      "chapters": [
+        "01"
+      ],
+      "kind": "svg",
+      "note": "Variantă din interfața demonstrativă; nu master de producție.",
+      "bytes": 2291,
+      "sha256": "3636c1ba82921f16ff50032cc7bdc7489c283e56469a400afaf352bea1dd97fc"
+    },
+    {
+      "path": "brand/demo/logo-b01-v03.png",
+      "title": "logo-b01-v03",
+      "chapters": [
+        "01"
+      ],
+      "kind": "png",
+      "note": "Variantă din interfața demonstrativă; nu master de producție.",
+      "bytes": 88829,
+      "sha256": "9a01c656ce7eafdb2953abd6b233b21237a4ead840e7fffddb92d1e183afda36"
+    }
+  ]
+}

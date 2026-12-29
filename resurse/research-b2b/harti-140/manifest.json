@@ -1,0 +1,109 @@
+{
+  "classification": "Owner-authorized local Git inclusion; public release review required",
+  "source_archive": "ESCOMOBIL_B2B_2027_140_Harti_si_Grafice.zip",
+  "source_archive_sha256": "2f11ae534723b3a21f866359169d269f5b68b61513e89457988964bf6b4c0c77",
+  "images": [
+    {
+      "path": "research-b2b/harti-140/country_allocation.png",
+      "archive_member": "country_allocation.png",
+      "bytes": 86412,
+      "sha256": "1216b290f5c20e4121798e2a4f28e0bec40c4137f570cf1be716bd47149fa035"
+    },
+    {
+      "path": "research-b2b/harti-140/dashboard_ab.png",
+      "archive_member": "dashboard_ab.png",
+      "bytes": 89988,
+      "sha256": "4f241bdfebdef9e31d3723bd83c56d0bde580b741454e1f5d9c269353726e8d2"
+    },
+    {
+      "path": "research-b2b/harti-140/europe_140.png",
+      "archive_member": "europe_140.png",
+      "bytes": 317469,
+      "sha256": "0ba3165336e224d1b295d740996047a3fd33100c37857a91dde9cb8171649c86"
+    },
+    {
+      "path": "research-b2b/harti-140/map_de.png",
+      "archive_member": "map_de.png",
+      "bytes": 281482,
+      "sha256": "1cd6ca5fce50d54c25c19fcc0842a9d9562af56db46aae076a00aa066dc775d3"
+    },
+    {
+      "path": "research-b2b/harti-140/map_fr.png",
+      "archive_member": "map_fr.png",
+      "bytes": 287910,
+      "sha256": "0095de8d4d71eee37a978370eb472307ab615d31ab497125ad58e3b4748ca2e8"
+    },
+    {
+      "path": "research-b2b/harti-140/map_gb.png",
+      "archive_member": "map_gb.png",
+      "bytes": 289805,
+      "sha256": "5e2ce1cde07b749c959474f45716de86581d7b19c664a9c79aac52eccc9b7bc4"
+    },
+    {
+      "path": "research-b2b/harti-140/map_ie.png",
+      "archive_member": "map_ie.png",
+      "bytes": 259980,
+      "sha256": "0bb752048e17ea9e616e9757e65d7eef31ddbb9709b3a6c9a03de9e5d1d70347"
+    },
+    {
+      "path": "research-b2b/harti-140/map_it.png",
+      "archive_member": "map_it.png",
+      "bytes": 313039,
+      "sha256": "f5db38fc06a8af693e6996a0875a2c1b18febef497a2b1d3b5149cd9c165fc58"
+    },
+    {
+      "path": "research-b2b/harti-140/map_nl.png",
+      "archive_member": "map_nl.png",
+      "bytes": 254558,
+      "sha256": "90e0768b5e6b509cc4e86d7014e7b6f8b5c2155dc1b4c5f5500d9a00db98c675"
+    },
+    {
+      "path": "research-b2b/harti-140/map_ro.png",
+      "archive_member": "map_ro.png",
+      "bytes": 291159,
+      "sha256": "73df65596cfb9840e0b0f7d09cae6f2faeb96ae4b5f9aa86c774effda84db141"
+    },
+    {
+      "path": "research-b2b/harti-140/share_de.png",
+      "archive_member": "share_de.png",
+      "bytes": 228169,
+      "sha256": "ae201c0a146444d036ae4ace77e7a7072361b519663777cbb473850aeb114cf1"
+    },
+    {
+      "path": "research-b2b/harti-140/share_fr.png",
+      "archive_member": "share_fr.png",
+      "bytes": 231882,
+      "sha256": "6243f4033bb16693de2e3e24de5f8c8412dde4bdeed83d7514effd341c280840"
+    },
+    {
+      "path": "research-b2b/harti-140/share_gb.png",
+      "archive_member": "share_gb.png",
+      "bytes": 235326,
+      "sha256": "f2b8db790e5b642743bb234cd3f0ba3f4da657f23687b8c421876fdf5ed33c35"
+    },
+    {
+      "path": "research-b2b/harti-140/share_ie.png",
+      "archive_member": "share_ie.png",
+      "bytes": 224185,
+      "sha256": "bd9244b6bb77f8ac02efd37a0ba6e55a8909d50f7b28d6e826843a944a30be42"
+    },
+    {
+      "path": "research-b2b/harti-140/share_it.png",
+      "archive_member": "share_it.png",
+      "bytes": 215090,
+      "sha256": "c987433725fc377d6e747064c6f2d6c07df6d910cf185d3b5c01269e450bea56"
+    },
+    {
+      "path": "research-b2b/harti-140/share_nl.png",
+      "archive_member": "share_nl.png",
+      "bytes": 201606,
+      "sha256": "5bcd01f12496d31c310b26b8f2ffe08af8aad4e09181f3c37d0925321a2aee4d"
+    },
+    {
+      "path": "research-b2b/harti-140/share_ro.png",
+      "archive_member": "share_ro.png",
+      "bytes": 222699,
+      "sha256": "64eb9468422976d083d0c871569d88273198f4dea3807690c4267777ddfc392e"
+    }
+  ]
+}

@@ -41,7 +41,7 @@ Paginile aprobate sunt indexabile, verificabile și relevante; website-ul nu pro
 
 ## Resurse pentru evaluare
 
-Consultați [indexul resurselor — CAP-08](RESURSE.md#cap-08). Originalele se accesează în biblioteca locală autorizată, în pagina `resurse-private/CAP-08.md`. Nu sunt atașamente publice aprobate.
+Consultați [indexul resurselor — CAP-08](RESURSE.md#cap-08). Consultați [documentele și materialele capitolului](resurse/CAP-08.md). Aprobarea pentru publicare rămâne distinctă de includerea în Git local.
 
 ## Capitole conexe
 

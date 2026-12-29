@@ -41,7 +41,7 @@ Identitatea este aprobată, ambele experiențe sunt ușor de utilizat și conduc
 
 ## Resurse pentru evaluare
 
-Consultați [indexul resurselor — CAP-01](RESURSE.md#cap-01). Originalele se accesează în biblioteca locală autorizată, în pagina `resurse-private/CAP-01.md`. Nu sunt atașamente publice aprobate.
+Consultați [indexul resurselor — CAP-01](RESURSE.md#cap-01). Consultați [documentele și materialele capitolului](resurse/CAP-01.md). Aprobarea pentru publicare rămâne distinctă de includerea în Git local.
 
 ## Capitole conexe
 

@@ -42,25 +42,21 @@ Partenerii autorizați pot utiliza funcțiile profesionale aprobate; termenii co
 
 ## Resurse pentru evaluare
 
-Consultați [indexul resurselor — CAP-13](RESURSE.md#cap-13). Originalele se accesează în biblioteca locală autorizată, în pagina `resurse-private/CAP-13.md`. Nu sunt atașamente publice aprobate.
-
-<!-- LOCAL-REVIEW-BEGIN: LOCAL MAIN ONLY / NU PUBLICAȚI -->
+Consultați [indexul resurselor — CAP-13](RESURSE.md#cap-13). Consultați [documentele și materialele capitolului](resurse/CAP-13.md). Aprobarea pentru publicare rămâne distinctă de includerea în Git local.
 
 ### Documente originale — cercetare B2B pentru export (29.12.2026)
 
-**Vizualizare strict locală pentru management. Această secțiune este inclusă în main local la cererea proprietarului. Nu publicați acest istoric pe GitHub; pregătiți separat o versiune publicabilă, aprobată, fără referințe la resursele private.**
+**Materiale originale de evaluare. Verificarea confidențialității și aprobarea pentru publicare sunt distincte de includerea în Git local.**
 
-- [📄 Raport PDF — cercetarea extinsă, 140 de companii](resurse-private/research-b2b/ESCOMOBIL_B2B_2027_140_Companii_Raport.pdf)
-- [📊 Excel — baza de cercetare cu 140 de companii](resurse-private/research-b2b/ESCOMOBIL_B2B_2027_140_Companii.xlsx)
-- [🗺️ Harta Europei — ediția extinsă, 140 de companii](resurse-private/research-b2b/harti-140/europe_140.png)
-- [📦 Arhiva originală de hărți și grafice](resurse-private/research-b2b/ESCOMOBIL_B2B_2027_140_Harti_si_Grafice.zip)
-- [Biblioteca B2B completă — hărțile pe țări, graficele și edițiile anterioare](resurse-private/CAP-13.md)
+- [📄 Raport PDF — cercetarea extinsă, 140 de companii](resurse/research-b2b/ESCOMOBIL_B2B_2027_140_Companii_Raport.pdf)
+- [📊 Excel — baza de cercetare cu 140 de companii](resurse/research-b2b/ESCOMOBIL_B2B_2027_140_Companii.xlsx)
+- [🗺️ Harta Europei — ediția extinsă, 140 de companii](resurse/research-b2b/harti-140/europe_140.png)
+- [📦 Arhiva originală de hărți și grafice](resurse/research-b2b/ESCOMOBIL_B2B_2027_140_Harti_si_Grafice.zip)
+- [Biblioteca B2B completă — hărțile pe țări, graficele și edițiile anterioare](resurse/CAP-13.md)
 
-![Harta extinsă a cercetării B2B — 140 de companii](resurse-private/research-b2b/harti-140/europe_140.png)
+![Harta extinsă a cercetării B2B — 140 de companii](resurse/research-b2b/harti-140/europe_140.png)
 
 Harta și fișierele sunt cele originale, nu sinteze recreate. Cercetarea nu reprezintă contracte sau cerere confirmată.
-
-<!-- LOCAL-REVIEW-END -->
 
 ## Capitole conexe
 
