@@ -41,6 +41,8 @@ Paginile aprobate sunt indexabile, verificabile și relevante; website-ul nu pro
 
 ## Resurse pentru evaluare
 
+**Ghid pentru management:** [Google Maps și Schema.org — câmpuri obligatorii, recomandate și verificare](GHID-GOOGLE-MAPS-SCHEMA-ORG.md). Include cele patru situații comerciale, fișele de pregătire și sursele oficiale. Documentarea ghidului nu înseamnă activarea profilurilor.
+
 Consultați [indexul resurselor — CAP-08](RESURSE.md#cap-08). Consultați [documentele și materialele capitolului](resurse/CAP-08.md). Aprobarea pentru publicare rămâne distinctă de includerea în Git local.
 
 ## Capitole conexe

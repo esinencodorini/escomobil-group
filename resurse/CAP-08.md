@@ -1,5 +1,7 @@
 # CAP-08 — Resurse de evaluare: SEO și vizibilitate
 
+[Ghid practic pentru management — Google Maps și Schema.org](../GHID-GOOGLE-MAPS-SCHEMA-ORG.md).
+
 **Materiale de evaluare — includerea în Git local nu reprezintă aprobare automată pentru publicare.**
 
 [← Biblioteca locală](README.md) · [Capitolul de dezvoltare](../CAP-08.md) · [Matricea centrală](../README.md)

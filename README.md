@@ -43,6 +43,8 @@ Procentele sunt **estimări de maturitate pentru scopul revizuit**, nu procente 
 
 ## Navigare și colaborare
 
+- [Ghid Google Maps și Schema.org](GHID-GOOGLE-MAPS-SCHEMA-ORG.md): cerințe pentru locații, servicii și website, prezentate pentru management.
+
 - [Roadmap — etape și dependențe](ROADMAP.md): succesiunea dezvoltării, pregătirea lansării și extinderile.
 - [Reguli de colaborare și confidențialitate](COLABORARE.md): cum confirmăm deciziile, actualizăm progresul și protejăm informațiile.
 - [Resurse pentru evaluarea proiectului](RESURSE.md): rapoarte, cercetări și referințe vizuale pe capitole. [Biblioteca de documente](resurse/README.md).

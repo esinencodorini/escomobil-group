@@ -30,6 +30,8 @@
 
 ## CAP-08
 
+[Ghid practic Google Maps și Schema.org pentru management](GHID-GOOGLE-MAPS-SCHEMA-ORG.md) — ce este obligatoriu, condiționat sau recomandat, fără cod.
+
 [Deschide resursele CAP-08](resurse/CAP-08.md)
 
 [SEO și vizibilitate](CAP-08.md): cercetări de piață și achiziție, rapoarte și materiale vizuale de planificare.
