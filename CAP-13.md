@@ -42,6 +42,8 @@ Partenerii autorizați pot utiliza funcțiile profesionale aprobate; termenii co
 
 ## Resurse pentru evaluare
 
+📘 **[Ghid Google Maps și Schema.org — cerințe și pregătire](GHID-GOOGLE-MAPS-SCHEMA-ORG.md)** — câmpuri obligatorii, condiționate și recomandate, variante de prezență locală, reguli pentru distribuitori și parteneri, plus fișe de pregătire pentru management, fără cod.
+
 Consultați [indexul resurselor — CAP-13](RESURSE.md#cap-13). Consultați [documentele și materialele capitolului](resurse/CAP-13.md). Aprobarea pentru publicare rămâne distinctă de includerea în Git local.
 
 ### Documente originale — cercetare B2B pentru export (29.12.2026)
